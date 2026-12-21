@@ -193,18 +193,9 @@ use_rslora = False      # Standard LoRA
 - ChatML formatting
 - Automatic padding/truncation
 
-## 📊 Expected Results
+## Evaluating mathematical answers
 
-**Base Model (Pre-training):**
-- Correctly formats responses
-- Basic arithmetic capability
-- May lack systematic step-by-step reasoning
-
-**Fine-tuned Model:**
-- Structured chain-of-thought reasoning
-- Explicit step markers (Step 1, Step 2...)
-- Clear final answer format (#### X)
-- Improved accuracy on multi-step problems
+Apply the same answer extractor to both checkpoints on the held-out GSM8K split. Count malformed answers separately and keep them in the overall denominator. A change in response format alone cannot establish an accuracy gain.
 
 ## 🛠️ Troubleshooting
 
